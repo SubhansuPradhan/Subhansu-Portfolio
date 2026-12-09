@@ -18,23 +18,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000022216084166" />
-      <entry key="MS500" value="1.1052358094767978" />
-      <entry key="S2" value="1.9422643572247686" />
-      <entry key="S5" value="2.4780701015365616" />
-      <entry key="S10" value="2.718951512287078" />
-      <entry key="S30" value="2.9064017710637637" />
-      <entry key="S60" value="3.0204312797269757" />
-      <entry key="M2" value="3.240100242358984" />
-      <entry key="M5" value="3.5779989798232914" />
-      <entry key="M10" value="3.7618172917713024" />
-      <entry key="M15" value="3.834444266330595" />
-      <entry key="M30" value="3.913636100504808" />
-      <entry key="H1" value="3.9558814560668605" />
-      <entry key="H2" value="3.977701372629239" />
-      <entry key="H4" value="3.98879018393935" />
-      <entry key="D1" value="3.998123237298889" />
-      <entry key="W1" value="3.9997316831121723" />
+      <entry key="MS100" value="1.1721885702773385" />
+      <entry key="MS500" value="1.9296576881548395" />
+      <entry key="S2" value="3.3118695538177896" />
+      <entry key="S5" value="4.153234838213068" />
+      <entry key="S10" value="4.5539368905878295" />
+      <entry key="S30" value="5.33390808110717" />
+      <entry key="S60" value="6.165549650147537" />
+      <entry key="M2" value="7.041122564693981" />
+      <entry key="M5" value="7.981515116712547" />
+      <entry key="M10" value="8.435203727003655" />
+      <entry key="M15" value="8.609431963231204" />
+      <entry key="M30" value="8.797212411476153" />
+      <entry key="H1" value="8.896632794219983" />
+      <entry key="H2" value="8.947810240328987" />
+      <entry key="H4" value="8.973776940403612" />
+      <entry key="D1" value="8.995611546171428" />
+      <entry key="W1" value="8.999372636728566" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -56,23 +56,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5625292802314286" />
-      <entry key="MS500" value="0.946286371996273" />
-      <entry key="S2" value="1.7844242536866988" />
-      <entry key="S5" value="2.383448327252001" />
-      <entry key="S10" value="2.6644827455525584" />
-      <entry key="S30" value="2.886338665822085" />
-      <entry key="S60" value="3.009556104104171" />
-      <entry key="M2" value="3.2337027125502873" />
-      <entry key="M5" value="3.574828789194778" />
-      <entry key="M10" value="3.760064483736443" />
-      <entry key="M15" value="3.833231451568016" />
-      <entry key="M30" value="3.9130055289933714" />
-      <entry key="H1" value="3.9555597203794393" />
-      <entry key="H2" value="3.9775388384936616" />
-      <entry key="H4" value="3.9887084933968384" />
-      <entry key="D1" value="3.9981095627983976" />
-      <entry key="W1" value="3.999729728149357" />
+      <entry key="MS100" value="0.3359515161984527" />
+      <entry key="MS500" value="1.6149337953445866" />
+      <entry key="S2" value="3.1901592586048593" />
+      <entry key="S5" value="4.09249586417139" />
+      <entry key="S10" value="4.520391986370522" />
+      <entry key="S30" value="5.318633790055619" />
+      <entry key="S60" value="6.155028961899747" />
+      <entry key="M2" value="7.033970257545266" />
+      <entry key="M5" value="7.977636123227354" />
+      <entry key="M10" value="8.432986866003676" />
+      <entry key="M15" value="8.607880084318221" />
+      <entry key="M30" value="8.796395792126805" />
+      <entry key="H1" value="8.896213555036212" />
+      <entry key="H2" value="8.947597787081875" />
+      <entry key="H4" value="8.973669992288501" />
+      <entry key="D1" value="8.995593620148433" />
+      <entry key="W1" value="8.999370073371542" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -130,7 +130,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.11879.105" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
       </set>
     </attachedChunks>
   </component>
@@ -168,7 +168,8 @@
       <workItem from="1788893818041" duration="1075000" />
       <workItem from="1794060996723" duration="3345000" />
       <workItem from="1794065102755" duration="497000" />
-      <workItem from="1794289593214" duration="15000" />
+      <workItem from="1794289593214" duration="162000" />
+      <workItem from="1796788473302" duration="757000" />
     </task>
     <servers />
   </component>
