@@ -7,13 +7,13 @@ export const profile = {
   github: "https://github.com/SubhansuPradhan",
   linkedin: "https://www.linkedin.com/in/subhansu-pradhan-sp040527",
   bio: [
-    "I'm a final-year Computer Science (Data Science) student at GIET University, Odisha. Most of my work so far has been BI and predictive modeling — cleaning data, building Power BI dashboards, training models that get evaluated on real metrics, not vibes.",
-    "Lately I've been pushing further into agentic AI: retrieval-augmented systems, and a multi-agent pipeline where one agent critiques and revises another's output before it ships.",
+    "I'm a final-year Computer Science (Data Science) student at GIET University, Odisha. I currently work as a Data Science Trainer at NetTech India, teaching Python, data analysis, and machine learning. Before that, I was a Data Analyst Intern, cleaning data, running EDA, building Power BI dashboards, and training predictive models.",
+    "On the AI side, I build with local LLMs. AgentLab is a multi-agent LangGraph system where a critic agent sends work back for revision. DataLystAI is a Streamlit app where you ask questions about your dataset in plain English. I'm also an Oracle Certified Foundations Associate in both AI and Agentic AI.",
   ],
 };
 
 export const stats = [
-  { num: "0.8 yrs", label: "hands-on experience across a data science trainer role, a data analyst internship, and an AI/ML internship" },,
+  { num: "0.8 yrs", label: "hands-on experience across a data science trainer role, a data analyst internship, and an AI/ML internship" },
   { num: "11", label: "projects shipped, from BI dashboards to agentic AI systems" },
   { num: "10+", label: "certifications completed across analytics, GenAI, and agentic AI" },
 ];
