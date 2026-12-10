@@ -18,23 +18,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1721885702773385" />
-      <entry key="MS500" value="1.9296576881548395" />
-      <entry key="S2" value="3.3118695538177896" />
-      <entry key="S5" value="4.153234838213068" />
-      <entry key="S10" value="4.5539368905878295" />
-      <entry key="S30" value="5.33390808110717" />
-      <entry key="S60" value="6.165549650147537" />
-      <entry key="M2" value="7.041122564693981" />
-      <entry key="M5" value="7.981515116712547" />
-      <entry key="M10" value="8.435203727003655" />
-      <entry key="M15" value="8.609431963231204" />
-      <entry key="M30" value="8.797212411476153" />
-      <entry key="H1" value="8.896632794219983" />
-      <entry key="H2" value="8.947810240328987" />
-      <entry key="H4" value="8.973776940403612" />
-      <entry key="D1" value="8.995611546171428" />
-      <entry key="W1" value="8.999372636728566" />
+      <entry key="MS100" value="1.0001007732794782" />
+      <entry key="MS500" value="1.4170163856590028" />
+      <entry key="S2" value="4.895591430584057" />
+      <entry key="S5" value="8.454499071201987" />
+      <entry key="S10" value="12.53893151421916" />
+      <entry key="S30" value="23.165619511822026" />
+      <entry key="S60" value="29.51697318855207" />
+      <entry key="M2" value="34.1509750609403" />
+      <entry key="M5" value="37.839070337803236" />
+      <entry key="M10" value="39.325091820832796" />
+      <entry key="M15" value="39.8598832476655" />
+      <entry key="M30" value="40.41745778245158" />
+      <entry key="H1" value="40.7054609468422" />
+      <entry key="H2" value="40.85189413420002" />
+      <entry key="H4" value="40.92573549890856" />
+      <entry key="D1" value="40.987592984837335" />
+      <entry key="W1" value="40.99822684159646" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -56,23 +56,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.3359515161984527" />
-      <entry key="MS500" value="1.6149337953445866" />
-      <entry key="S2" value="3.1901592586048593" />
-      <entry key="S5" value="4.09249586417139" />
-      <entry key="S10" value="4.520391986370522" />
-      <entry key="S30" value="5.318633790055619" />
-      <entry key="S60" value="6.155028961899747" />
-      <entry key="M2" value="7.033970257545266" />
-      <entry key="M5" value="7.977636123227354" />
-      <entry key="M10" value="8.432986866003676" />
-      <entry key="M15" value="8.607880084318221" />
-      <entry key="M30" value="8.796395792126805" />
-      <entry key="H1" value="8.896213555036212" />
-      <entry key="H2" value="8.947597787081875" />
-      <entry key="H4" value="8.973669992288501" />
-      <entry key="D1" value="8.995593620148433" />
-      <entry key="W1" value="8.999370073371542" />
+      <entry key="MS100" value="0.9396153965427367" />
+      <entry key="MS500" value="1.3978362838796563" />
+      <entry key="S2" value="4.878088269884157" />
+      <entry key="S5" value="8.442219004184254" />
+      <entry key="S10" value="12.526957633288976" />
+      <entry key="S30" value="23.152609535674834" />
+      <entry key="S60" value="29.50588673065444" />
+      <entry key="M2" value="34.142769068564434" />
+      <entry key="M5" value="37.83445012256901" />
+      <entry key="M10" value="39.322422917899324" />
+      <entry key="M15" value="39.85800833262624" />
+      <entry key="M30" value="40.416467676496545" />
+      <entry key="H1" value="40.704951732822714" />
+      <entry key="H2" value="40.85163585306951" />
+      <entry key="H4" value="40.92560542248403" />
+      <entry key="D1" value="40.98757117395335" />
+      <entry key="W1" value="40.99822372251624" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -170,7 +170,7 @@
       <workItem from="1794065102755" duration="497000" />
       <workItem from="1794289593214" duration="162000" />
       <workItem from="1796788473302" duration="980000" />
-      <workItem from="1796902446318" duration="855000" />
+      <workItem from="1796902446318" duration="1166000" />
     </task>
     <servers />
   </component>

@@ -2,7 +2,7 @@ export const profile = {
   name: "Subhansu Pradhan",
   role: "Data Science student turning messy datasets into dashboards people read, models that hold up, and agents that check their own work.",
   photo: "/icons/Profile.jpeg",
-  cvUrl: "https://subhansuresume27.tiiny.site",
+  cvUrl: "https://subhansuresume27.tiiny.site/",
   email: "subhansup27@gmail.com",
   github: "https://github.com/SubhansuPradhan",
   linkedin: "https://www.linkedin.com/in/subhansu-pradhan-sp040527",
