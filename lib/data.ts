@@ -2,7 +2,7 @@ export const profile = {
   name: "Subhansu Pradhan",
   role: "Data Science student turning messy datasets into dashboards people read, models that hold up, and agents that check their own work.",
   photo: "/icons/Profile.jpeg",
-  cvUrl: "https://still-thunder-532.linkyhost.com",
+  cvUrl: "https://subhansuresume27.tiiny.site",
   email: "subhansup27@gmail.com",
   github: "https://github.com/SubhansuPradhan",
   linkedin: "https://www.linkedin.com/in/subhansu-pradhan-sp040527",
@@ -13,7 +13,7 @@ export const profile = {
 };
 
 export const stats = [
-  { num: "0.7 yrs", label: "hands-on experience across data analyst and AI/ML internships" },
+  { num: "0.8 yrs", label: "hands-on experience across a data science trainer role, a data analyst internship, and an AI/ML internship" },,
   { num: "11", label: "projects shipped, from BI dashboards to agentic AI systems" },
   { num: "10+", label: "certifications completed across analytics, GenAI, and agentic AI" },
 ];
@@ -21,15 +21,14 @@ export const stats = [
 export const experience = [
   {
     when: "Oct 2026 – Present",
-    role: "Data Science Trainer(Technical Faculty)",
-    org: "NetTech India",
+    role: "Data Science Trainer (Technical Faculty)",
+    org: "NetTech India · Andheri (West), Mumbai",
     points: [
-      "Deliver technical training to students in programming, Python, and Data Science concepts.",
-      "Teach Python fundamentals, including data types, control flow, functions, OOP, and exception handling.",
-      "Provide practical training in SQL, NumPy, Pandas, Matplotlib, and data visualization.",
-      "Explain Machine Learning concepts and algorithms with real-world examples and practical demonstrations.",
-      "Guide students through hands-on exercises, assignments, and practical projects.",
-      "Simplify complex technical concepts to help students develop strong programming and analytical skills."
+      "Teach Python programming and Data Science concepts through practical examples and hands-on exercises.",
+      "Train students in NumPy, Pandas, Matplotlib, and Seaborn for data analysis and visualization.",
+      "Explain SQL, statistics, and Machine Learning concepts using simple examples and real-world applications.",
+      "Guide students in implementing Machine Learning algorithms and working with datasets through practical sessions.",
+      "Prepare learning materials, coding exercises, and assignments to strengthen students' technical skills.",
     ],
   },
   {
@@ -66,21 +65,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "NexaFlow",
-    status: "Flagship",
+    name: "AgentLab",
+    status: "Completed",
     summary:
-      "A support agent built as a full RAG pipeline from scratch — custom chunking, embeddings via Sentence Transformers, retrieval through ChromaDB across a 16-document knowledge base. Sorts incoming users into three personas and adjusts tone and depth accordingly.",
+        "A multi-agent LangGraph system where a critic agent reviews each output and sends it back for revision until it holds up, instead of trusting a single model pass. The work is split across specialized agents in one graph, with unit tests covering the Validation Agent.",
+    metric: "Runs fully local on Ollama (qwen3.5:4b), picked to fit a 4GB laptop GPU. PostgreSQL stores experiment runs and ChromaDB handles semantic memory.",
+    tags: ["Python", "LangGraph", "LangChain", "Ollama", "PostgreSQL", "Streamlit", "Agentic AI"],
+    repo: "https://github.com/SubhansuPradhan/AgentLab",
+  },
+  {
+    name: "NexaFlow",
+    status: "Completed",
+    summary:
+        "A support agent built as a full RAG pipeline from scratch — custom chunking, embeddings via Sentence Transformers, retrieval through ChromaDB across a 16-document knowledge base. Sorts incoming users into three personas and adjusts tone and depth accordingly.",
     metric: "Escalates on keyword triggers, low retrieval confidence, or long back-and-forths — hands off to a human with a summary.",
     tags: ["Python", "Ollama / Llama 3.2", "ChromaDB", "AI Integration", "Sentence Transformers", "Streamlit", "RAG"],
     repo: "https://github.com/SubhansuPradhan/Nexaflow-Support-Agent",
-  },
-  {
-    name: "AgentLab",
-    status: "In progress",
-    summary:
-      "Current focus. A multi-agent LangGraph system with a critic-driven self-revision loop — one agent generates, another critiques against a rubric, and the output is revised before it's accepted.",
-    metric: "Running locally on Ollama (qwen3.5:4b) to fit a 4GB VRAM laptop GPU.",
-    tags: ["Python", "LangGraph", "LangChain", "PostgreSQL", "Sentence Transformers", "Streamlit", "Agentic AI"],
   },
   {
     name: "DataLystAI",
